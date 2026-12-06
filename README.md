@@ -11,6 +11,14 @@ Static HTML, CSS and JavaScript hosted with GitHub Pages. The site has no build 
 
 `script.js` preserves RU/EN selection in local storage across pages, toggles the small-screen menu, and keeps the interactive DON’T PRESS! button. `style.css` contains responsive styling and reduced-motion support. No external font or JS library is required.
 
+## Adding a game
+
+1. Add an approved, optimized poster under `assets/` and record its dimensions. Keep the original artwork and do not label concept art as gameplay screenshots.
+2. Add a game card in the `#games` section of `index.html`, including Russian and English copy through the existing `data-en` attributes, meaningful image `alt` text, platform, language, development status, and a page link. Keep unreleased download destinations as plain status text.
+3. Create a matching detail page by following `game.html`: unique title and description, canonical URL, social metadata with an approved image, bilingual navigation/content, Telegram links, and the shared header/footer. Add its page to `sitemap.xml` and link it from the catalog.
+4. Add translations for all visible labels and accessible names. Verify language persistence between the new page and the existing pages.
+5. Check the page at the supported narrow and wide viewport sizes, verify keyboard/touch access, image loading, local links, and reduced-motion behavior. Keep image intrinsic dimensions in HTML and lazy-load artwork below the fold.
+
 ## Brand assets
 
 Only existing approved images are used: `assets/game-icon.webp`, `assets/hero.webp`, and `icon.png`. The original game icon/favicon has not been replaced. The studio wordmark is text because no separate studio logo was present in the repository.

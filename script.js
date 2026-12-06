@@ -1,19 +1,107 @@
 'use strict';
-const items=[...document.querySelectorAll('[data-en]')];items.forEach(el=>el.dataset.ru=el.innerHTML);
-function language(lang){lang=lang==='en'?'en':'ru';document.documentElement.lang=lang;items.forEach(el=>el.innerHTML=el.dataset[lang]);document.querySelectorAll('[data-lang]').forEach(b=>{b.classList.toggle('active',b.dataset.lang===lang);b.setAttribute('aria-pressed',String(b.dataset.lang===lang))});try{localStorage.setItem('vn-language',lang)}catch{}}
-let initial='ru';try{initial=localStorage.getItem('vn-language')||'ru'}catch{}language(initial);document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>language(b.dataset.lang)));
-const menu=document.querySelector('.menu'),nav=document.querySelector('nav');menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',String(nav.classList.toggle('open'))));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
-let timeout;document.querySelectorAll('.hotspot').forEach(b=>b.addEventListener('click',()=>{const toast=b.parentElement.querySelector('.toast');toast.hidden=false;clearTimeout(timeout);timeout=setTimeout(()=>toast.hidden=true,3500)}));
-document.querySelectorAll('.embers').forEach(layer=>{for(let i=0;i<20;i++){const dot=document.createElement('i');dot.style.left=(i*37%100)+'%';dot.style.top=(i*23%100)+'%';dot.style.animationDelay=-(i*.43)+'s';layer.append(dot)}});
 
-// Cinematic effects: no external dependencies.
-const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
-document.querySelectorAll('.hero').forEach(hero=>{
- const smoke=document.createElement('div');smoke.className='smoke';smoke.setAttribute('aria-hidden','true');hero.querySelector('.art').after(smoke);
- const button=hero.querySelector('.hotspot');let pressTimer;
- button.addEventListener('click',()=>{hero.classList.add('is-pressed');clearTimeout(pressTimer);pressTimer=setTimeout(()=>hero.classList.remove('is-pressed'),220)});
-});
-if(!reducedMotion.matches && 'IntersectionObserver' in window){
- const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target)}}),{threshold:0,rootMargin:'0px 0px 30px 0px'});
- document.querySelectorAll('.split section,.news article,.news > h2,footer .wrap').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('reveal-ready');observer.observe(el)}});
+const root = document.documentElement;
+root.classList.add('js-enabled');
+
+const languageKey = 'vn-language';
+const russianTitle = document.title;
+const translated = [...document.querySelectorAll('[data-en]')];
+for (const element of translated) element.dataset.ru = element.innerHTML;
+
+function setLanguage(requested) {
+  const lang = requested === 'en' ? 'en' : 'ru';
+  root.lang = lang;
+  for (const element of translated) element.innerHTML = element.dataset[lang] ?? element.dataset.ru;
+  if (root.dataset.titleEn) document.title = lang === 'en' ? root.dataset.titleEn : russianTitle;
+  for (const element of document.querySelectorAll('[data-en-content]')) {
+    if (!element.dataset.ruContent) element.dataset.ruContent = element.getAttribute('content') ?? '';
+    element.setAttribute('content', lang === 'en' ? element.dataset.enContent : element.dataset.ruContent);
+  }
+  for (const element of document.querySelectorAll('[data-en-aria]')) {
+    if (!element.dataset.ruAria) element.dataset.ruAria = element.getAttribute('aria-label') ?? '';
+    element.setAttribute('aria-label', lang === 'en' ? element.dataset.enAria : element.dataset.ruAria);
+  }
+  for (const button of document.querySelectorAll('[data-lang]')) {
+    const active = button.dataset.lang === lang;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+  }
+  try { localStorage.setItem(languageKey, lang); } catch { /* Storage may be disabled. */ }
+}
+
+let initialLanguage = 'ru';
+try {
+  const savedLanguage = localStorage.getItem(languageKey);
+  if (savedLanguage === 'ru' || savedLanguage === 'en') initialLanguage = savedLanguage;
+} catch { /* Keep the default language when storage is unavailable. */ }
+setLanguage(initialLanguage);
+
+for (const button of document.querySelectorAll('[data-lang]')) {
+  button.addEventListener('click', () => setLanguage(button.dataset.lang));
+}
+
+const menuButton = document.querySelector('.menu');
+const nav = document.querySelector('#primary-nav');
+if (menuButton && nav) {
+  const closeMenu = () => {
+    nav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  };
+  menuButton.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      closeMenu();
+      menuButton.focus();
+    }
+  });
+}
+
+for (const button of document.querySelectorAll('.hotspot')) {
+  let timeoutId;
+  button.addEventListener('click', () => {
+    const hero = button.closest('.hero, .game-hero');
+    const toast = hero?.querySelector('.toast');
+    if (!hero || !toast) return;
+    hero.classList.add('is-pressed');
+    toast.hidden = false;
+    window.clearTimeout(timeoutId);
+    timeoutId = window.setTimeout(() => {
+      toast.hidden = true;
+      hero.classList.remove('is-pressed');
+    }, 3500);
+  });
+}
+
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reduceMotion) {
+  for (const layer of document.querySelectorAll('.embers')) {
+    const fragment = document.createDocumentFragment();
+    for (let i = 0; i < 12; i += 1) {
+      const ember = document.createElement('i');
+      ember.style.left = `${(i * 37) % 100}%`;
+      ember.style.top = `${(i * 23) % 100}%`;
+      ember.style.animationDelay = `${-(i * 0.43)}s`;
+      fragment.append(ember);
+    }
+    layer.append(fragment);
+  }
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add('revealed');
+        observer.unobserve(entry.target);
+      }
+    }, { threshold: 0, rootMargin: '0px 0px 32px 0px' });
+    for (const element of document.querySelectorAll('.game-card, .news-item, .testing-panel, .studio-manifesto')) {
+      if (element.getBoundingClientRect().top > window.innerHeight) {
+        element.classList.add('reveal-ready');
+        observer.observe(element);
+      }
+    }
+  }
 }

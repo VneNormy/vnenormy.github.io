@@ -21,6 +21,10 @@ function setLanguage(requested) {
     if (!element.dataset.ruAria) element.dataset.ruAria = element.getAttribute('aria-label') ?? '';
     element.setAttribute('aria-label', lang === 'en' ? element.dataset.enAria : element.dataset.ruAria);
   }
+  for (const image of document.querySelectorAll('img[data-en-alt]')) {
+    if (!image.dataset.ruAlt) image.dataset.ruAlt = image.alt;
+    image.alt = lang === 'en' ? image.dataset.enAlt : image.dataset.ruAlt;
+  }
   for (const button of document.querySelectorAll('[data-lang]')) {
     const active = button.dataset.lang === lang;
     button.classList.toggle('active', active);

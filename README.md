@@ -6,7 +6,7 @@ Static HTML, CSS and JavaScript hosted with GitHub Pages. The site has no build 
 
 - `index.html` — studio overview, game catalog, news, testing information and contacts.
 - `game.html` — DON’T PRESS! / НЕ НАЖИМАЙ! overview.
-- `wrong-floor.html` — WRONG FLOOR / НЕ ТОТ ЭТАЖ overview. The artwork is a neutral CSS placeholder until an approved poster is supplied.
+- `wrong-floor.html` — WRONG FLOOR / НЕ ТОТ ЭТАЖ overview with the approved poster.
 - `privacy.html` — existing bilingual privacy policy; retained and linked from every page footer.
 
 `script.js` preserves RU/EN selection in local storage across pages, toggles the small-screen menu, and keeps the interactive DON’T PRESS! button. `style.css` contains responsive styling and reduced-motion support. No external font or JS library is required.
@@ -21,15 +21,11 @@ Static HTML, CSS and JavaScript hosted with GitHub Pages. The site has no build 
 
 ## Brand assets
 
-Only existing approved images are used: `assets/game-icon.webp`, `assets/hero.webp`, and `icon.png`. The original game icon/favicon has not been replaced. The studio wordmark is text because no separate studio logo was present in the repository.
+The owner-supplied source PNGs are preserved byte-for-byte in `assets/originals/`. Their optimized WebP renditions are served from `assets/`: poster variants at 480, 768 and 1024 px wide, and logo mark/lockup renditions at 320 and 640 px. The PNG favicon and 180×180 Apple Touch Icon use the supplied VG emblem without stretching it.
 
-Suggested owner-provided asset paths and sizes:
+`assets/studio-social-preview.webp` is the 1200×630 studio card composed from the supplied logo and both official game posters. The home page uses that card for social previews; each game page uses its own poster. The WRONG FLOOR CSS placeholder has been replaced by the approved poster.
 
-- `assets/studio-logo.svg` — official transparent vector wordmark, wide layout, with a high-contrast variant suitable for a dark background. Recommended artboard around 720×220 CSS pixels; keep vector viewBox proportional.
-- `assets/wrong-floor-poster.webp` — approved key art for the second game; recommended 1600×900 for the game card/detail art.
-- `assets/studio-social-preview.webp` — approved studio-wide Open Graph image, 1200×630. Until supplied, the home page uses the existing `assets/hero.webp`; the Wrong Floor page intentionally has no game-art preview image.
-
-Do not replace the CSS placeholder with synthetic art or screenshots. Replace it only with owner-approved artwork. Keep image files optimized and provide meaningful alt text when they communicate information.
+Keep source artwork unchanged in `assets/originals/`, generate derivatives from those files, use `srcset`/`sizes` for responsive posters, and provide meaningful localized alt text for informative images. Do not label promotional art as gameplay screenshots.
 
 ## Local check
 

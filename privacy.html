@@ -1,1 +1,296 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>VNENORMY — Privacy</title><meta name="description" content="Предварительная политика конфиденциальности тестовой версии игры НЕ НАЖИМАЙ!" data-en-content="Draft privacy policy for the DON’T PRESS! test version."><link rel="icon" href="assets/studio-favicon.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180"><meta name="theme-color" content="#0d0d0d"><style>body{background:#101014;color:#eee;font:16px/1.65 system-ui,sans-serif;margin:0}main{max-width:780px;margin:auto;padding:max(28px,env(safe-area-inset-top)) max(28px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left))}a{color:#ff777d;overflow-wrap:anywhere}h1{font-size:clamp(26px,5vw,44px)}h2{font-size:21px;margin-top:32px}button{min-width:44px;min-height:44px;background:#29292e;color:white;border:1px solid #777;border-radius:8px;padding:10px 18px;cursor:pointer}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}section{border-top:1px solid #444;margin-top:24px}footer{margin-top:40px;color:#aaa}@media(max-width:480px){main{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}h1{font-size:22px}}</style><main><header><a href="index.html">← VNENORMY</a><div><button type="button" onclick="setPrivacyLanguage('ru')" aria-pressed="false">RU</button> <button type="button" onclick="setPrivacyLanguage('en')" aria-pressed="false">EN</button></div></header><section id="ru"><h1>Политика конфиденциальности</h1><p>VNENORMY Games · 04.12.2026</p><h2>Статус документа</h2><p>Предварительная политика для тестовой версии игры «НЕ НАЖИМАЙ!». Перед публичным выпуском сведения будут уточнены по фактической реализации.</p><h2>Локальные данные</h2><p>Игра хранит настройки, таймеры, статистику и достижения на устройстве. Их можно удалить через настройки Android, очистив данные приложения.</p><h2>Реклама</h2><p>В игре предусмотрена добровольная реклама Google AdMob и управление согласием через Google UMP. Google может обрабатывать идентификаторы устройства, IP-адрес, сведения о взаимодействии с рекламой и диагностические данные в зависимости от настроек и согласия. Подробнее: <a href="https://policies.google.com/privacy">политика Google</a>.</p><h2>Мировой рейтинг</h2><p>Планируется использование Supabase для хранения результатов, идентификаторов игроков и проверки рекламных наград. Серверная часть ещё не подтверждена как действующая. Подробнее: <a href="https://supabase.com/privacy">политика Supabase</a>.</p><h2>Внешние ссылки</h2><p>Twitch и DonationAlerts открывают сторонние сервисы с собственными правилами конфиденциальности. Платёжные данные не запрашиваются внутри игры.</p><h2>Удаление данных и вопросы</h2><p>Для запросов о доступе или удалении серверных данных, если они существуют, напишите на <a href="mailto:vnenormy.games@gmail.com">vnenormy.games@gmail.com</a>. Не отправляйте пароли или платёжные данные.</p></section><section id="en" hidden><h1>Privacy policy</h1><p>VNENORMY Games · 04.12.2026</p><h2>Document status</h2><p>Draft policy for the test version of DON’T PRESS! Details will be confirmed against the actual implementation before public release.</p><h2>Local data</h2><p>The game stores settings, timers, statistics and achievements on the device. You can remove them by clearing app data in Android settings.</p><h2>Advertising</h2><p>The game includes optional Google AdMob ads and Google UMP consent management. Google may process device identifiers, IP addresses, ad interactions and diagnostic data depending on settings and consent. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p><h2>Leaderboards</h2><p>Supabase is planned for storing scores, player identifiers and validating ad rewards. The backend has not yet been confirmed operational. See <a href="https://supabase.com/privacy">Supabase privacy policy</a>.</p><h2>External links</h2><p>Twitch and DonationAlerts open third-party services with their own privacy policies. Payment details are not requested inside the game.</p><h2>Data deletion and questions</h2><p>For access or deletion requests concerning server data, if any exists, contact <a href="mailto:vnenormy.games@gmail.com">vnenormy.games@gmail.com</a>. Do not send passwords or payment details.</p></section><footer>© 2026 VNENORMY</footer></main><script>function setPrivacyLanguage(l){const description=document.querySelector('meta[name=description]');if(description&&!description.dataset.ruContent)description.dataset.ruContent=description.content;l=l==='en'?'en':'ru';document.documentElement.lang=l;document.title=l==='en'?'VNENORMY — Privacy':'Политика конфиденциальности';if(description)description.content=l==='en'?description.dataset.enContent:description.dataset.ruContent;for(const k of ['ru','en'])document.getElementById(k).hidden=k!==l;document.querySelectorAll('header button').forEach(b=>b.setAttribute('aria-pressed',String(b.textContent.trim().toLowerCase()===l)));try{localStorage.setItem('vn-language',l)}catch{}}let l;try{l=localStorage.getItem('vn-language')}catch{}setPrivacyLanguage(l==='en'||l==='ru'?l:(navigator.language||'ru').startsWith('ru')?'ru':'en')</script></html>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d0d0d"><meta name="referrer" content="no-referrer"><meta name="description" content="Политика конфиденциальности игры НЕ НАЖИМАЙ! / DON'T PRESS! VNENORMY GAMES."><link rel="canonical" href="https://vnenormy.github.io/privacy.html"><link rel="icon" href="assets/studio-favicon.png" type="image/png" sizes="64x64"><title>Политика конфиденциальности — НЕ НАЖИМАЙ!</title><style>body{background:#101014;color:#eee;font:16px/1.65 system-ui,sans-serif;margin:0}main{max-width:780px;margin:auto;padding:max(28px,env(safe-area-inset-top)) max(28px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left))}a{color:#ff777d;overflow-wrap:anywhere}h1{font-size:clamp(26px,5vw,44px)}h2{font-size:21px;margin-top:32px}h3{font-size:18px;margin-top:24px}button{min-width:44px;min-height:44px;background:#29292e;color:white;border:1px solid #777;border-radius:8px;padding:10px 18px;cursor:pointer}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}article{border-top:1px solid #444;margin-top:24px}footer{margin-top:40px;color:#aaa;border-top:1px solid #444;padding-top:20px}code{overflow-wrap:anywhere}@media(max-width:480px){main{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}h1{font-size:22px}}</style></head><body><main><header><a href="index.html">← VNENORMY GAMES</a><nav><a href="account-deletion.html">Удаление аккаунта / Account deletion</a><button type="button" onclick="setPrivacyLanguage('ru')" aria-pressed="true">RU</button><button type="button" onclick="setPrivacyLanguage('en')" aria-pressed="false">EN</button></nav></header><article id="ru"><h1>ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</h1>
+<h2>НЕ НАЖИМАЙ! / DON'T PRESS!</h2>
+<p><strong>VNENORMY GAMES</strong></p>
+<p>Редакция от 8 декабря 2026 года.</p>
+<h3>1. Общие положения</h3>
+<p>Настоящая политика конфиденциальности описывает порядок обработки и защиты данных пользователей мобильной игры «НЕ НАЖИМАЙ!» (DON'T PRESS!).</p>
+<p>Разработчик и ответственное лицо: Кимасов Никита Сергеевич, независимый разработчик VNENORMY GAMES, Республика Казахстан.</p>
+<p>Контакт для обращений: vnenormy.games@gmail.com</p>
+<p>Официальный сайт: <a href="https://vnenormy.github.io">https://vnenormy.github.io</a></p>
+<p>Игра предназначена для международного распространения в странах, где она доступна на законных основаниях.</p>
+<h3>2. Какие данные обрабатываются</h3>
+<p><strong>Локальные данные</strong></p>
+<p>На устройстве пользователя могут храниться:</p>
+<ul>
+<li>Игровой прогресс и настройки.</li>
+<li>Выбранный язык.</li>
+<li>История игровых попыток.</li>
+<li>Личные рекорды и статистика.</li>
+<li>Достижения.</li>
+<li>Игровой псевдоним.</li>
+<li>Состояние восстановления игрового времени.</li>
+</ul>
+<p>Эти данные используются для обеспечения работы игры.</p>
+<p><strong>Онлайн-профиль и мировой рейтинг</strong></p>
+<p>Для использования онлайн-рейтинга применяется анонимная авторизация через Supabase.</p>
+<p>При использовании онлайн-функций могут обрабатываться:</p>
+<ul>
+<li>Внутренний идентификатор пользователя.</li>
+<li>Игровой псевдоним.</li>
+<li>Игровые результаты и режимы.</li>
+<li>Идентификаторы игровых попыток.</li>
+<li>Временные отметки.</li>
+<li>Сведения о восстановлении игрового времени.</li>
+<li>Технические данные, необходимые для безопасности и предотвращения мошенничества.</li>
+</ul>
+<p>Игровой псевдоним и результаты могут отображаться в публичном рейтинге.</p>
+<p>Для анонимной авторизации игра не требует предоставления имени, электронной почты или пароля.</p>
+<p>Серверная инфраструктура может обрабатывать IP-адреса и технические журналы запросов.</p>
+<h3>3. Реклама</h3>
+<p>Игра использует Google AdMob для показа добровольной рекламы с вознаграждением.</p>
+<p>Рекламные ролики запрашиваются пользователем для восстановления игрового времени.</p>
+<p>Игра не использует принудительную межстраничную или баннерную рекламу.</p>
+<p>Google Mobile Ads SDK может обрабатывать:</p>
+<ul>
+<li>IP-адрес.</li>
+<li>Идентификаторы устройства или аккаунта.</li>
+<li>Сведения о взаимодействии с приложением.</li>
+<li>Диагностические данные.</li>
+<li>Другие технические сведения, необходимые для рекламы, аналитики и предотвращения мошенничества.</li>
+</ul>
+<p>Для управления рекламным согласием используется Google User Messaging Platform (UMP).</p>
+<p>Рекламный SDK может обрабатывать технические сведения после инициализации, даже если пользователь ещё не запросил рекламный ролик.</p>
+<p>При серверной проверке рекламного вознаграждения могут передаваться анонимный идентификатор игрока и одноразовый идентификатор операции.</p>
+<p>Отказ от просмотра рекламы не ограничивает доступ к основным игровым режимам.</p>
+<h3>4. Цели обработки данных</h3>
+<p>Данные обрабатываются для:</p>
+<ul>
+<li>Обеспечения работы игры.</li>
+<li>Сохранения прогресса и настроек.</li>
+<li>Расчёта статистики и достижений.</li>
+<li>Формирования мирового рейтинга.</li>
+<li>Подтверждения рекламных вознаграждений.</li>
+<li>Предотвращения мошенничества и злоупотреблений.</li>
+<li>Обеспечения безопасности.</li>
+<li>Обработки обращений пользователей.</li>
+</ul>
+<p>Обработка осуществляется на применимых законных основаниях, включая согласие пользователя, когда оно необходимо, предоставление запрошенных функций и обеспечение безопасности сервиса.</p>
+<h3>5. Сторонние сервисы</h3>
+<p>В игре используются или доступны следующие сторонние сервисы:</p>
+<p><strong>Supabase</strong> — анонимная авторизация, серверное хранение данных, мировой рейтинг и проверка рекламных вознаграждений.</p>
+<p><strong>Google AdMob</strong> — рекламные объявления и связанные рекламные технологии.</p>
+<p><strong>Google UMP</strong> — управление рекламным согласием.</p>
+<p><strong>DonationAlerts</strong> — добровольная финансовая поддержка разработчика.</p>
+<p><strong>Telegram</strong> — официальный канал студии.</p>
+<p><strong>Twitch</strong> — канал автора игры.</p>
+<p>При открытии внешних ссылок пользователь переходит в стороннее приложение или браузер. Обработка данных такими сервисами регулируется их собственными политиками конфиденциальности.</p>
+<p>Игра не требует обязательной подписки на социальные сети.</p>
+<h3>6. Добровольная поддержка разработчика</h3>
+<p>Пользователь может добровольно поддержать разработчика через DonationAlerts.</p>
+<p>Игра не принимает платежи непосредственно, не запрашивает банковские реквизиты и не обрабатывает платёжные данные.</p>
+<p>Пожертвования не предоставляют игровых преимуществ.</p>
+<p>Обработка платежей осуществляется сторонним сервисом.</p>
+<h3>7. Карточки игровых результатов</h3>
+<p>Пользователь может создавать, сохранять и отправлять изображения со своими игровыми результатами.</p>
+<p>Карточки формируются непосредственно на устройстве и могут содержать:</p>
+<ul>
+<li>Игровой режим.</li>
+<li>Длительность попытки.</li>
+<li>Личный рекорд.</li>
+<li>Количество попыток и достижений.</li>
+<li>Ссылку на игру.</li>
+</ul>
+<p>Карточки не содержат внутренних идентификаторов аккаунта, токенов авторизации или электронной почты.</p>
+<p>Игра не загружает карточки в собственное облачное хранилище и не публикует их автоматически.</p>
+<p>При использовании функции «Поделиться» изображение передаётся выбранному пользователем приложению через системное меню Android.</p>
+<p>Сохранённые изображения остаются на устройстве до их удаления пользователем.</p>
+<h3>8. Хранение и удаление данных</h3>
+<p>Локальные игровые данные сохраняются на устройстве пользователя до удаления прогресса в игре, очистки данных приложения или удаления приложения. Изображения, сохранённые в галерею, пользователь удаляет отдельно.</p>
+<p>Онлайн-профиль и связанные серверные данные можно удалить в игре либо на странице <a href="https://vnenormy.github.io/account-deletion.html">удаления аккаунта</a>, используя заранее сохранённый одноразовый код. Запросы без кода принимаются по адресу <a href="mailto:vnenormy.games@gmail.com">vnenormy.games@gmail.com</a>. Получение обращения подтверждается в течение 3 рабочих дней. После достаточной проверки принадлежности аккаунт и связанные серверные данные удаляются в течение 30 календарных дней; при недостаточном подтверждении запрашиваются дополнительные сведения. Не отправляйте пароль, токен, UUID, псевдоним или секретный ключ.</p>
+<p>При успешном удалении удаляются Supabase Auth аккаунт, профиль и псевдоним, ранговые попытки и связанные записи восстановления и проверки рекламных вознаграждений, а также относящиеся к аккаунту лимитные данные. Код удаления хранится только в виде SHA-256-хеша и удаляется при использовании, отзыве, замене или удалении аккаунта. Для блокировки уже выданного доступа сохраняется односторонний хеш идентификатора аккаунта на 8 дней — это покрывает опубликованный Supabase максимальный срок JWT в 7 дней с временным запасом. После истечения срока запись становится доступна для пакетной автоматической очистки при последующих запросах; фактическая очистка может произойти позже. Для ограничения перебора сервер хранит HMAC-представление сетевого адреса и счётчик попыток; они становятся доступными для очистки через 24 часа и очищаются при последующих запросах, поэтому фактическое удаление может произойти позже.</p>
+<p>Удаление аккаунта не удаляет локальные сохранения, изображения в галерее, журналы провайдера Supabase или сведения, ранее полученные Google AdMob. По документации Supabase, журналы API/DB на плане Free обычно доступны 1 день; фактическая настройка проекта отдельно не подтверждена. Срок хранения рекламных данных определяется Google и не контролируется этой игрой. Удаление приложения само по себе не удаляет онлайн-аккаунт.</p>
+<h3>9. Международная обработка данных</h3>
+<p>Игра предназначена для международного распространения.</p>
+<p>Серверная инфраструктура Supabase размещена в регионе Сидней, Австралия.</p>
+<p>Сторонние поставщики услуг могут обрабатывать данные в других странах в соответствии со своими политиками и применимым законодательством.</p>
+<p>При международной передаче данных применяются предусмотренные законодательством требования и меры защиты, когда они необходимы.</p>
+<h3>10. Безопасность данных</h3>
+<p>Для защиты данных используются механизмы серверной авторизации, ограничения доступа к базе данных, ограничения запросов, одноразовые идентификаторы операций и криптографическая проверка подписей рекламных вознаграждений.</p>
+<p>Несмотря на принимаемые меры, абсолютная безопасность электронных систем не может быть гарантирована.</p>
+<p>Пользователям не следует отправлять разработчику пароли, платёжные реквизиты или секретные токены.</p>
+<h3>11. Возрастные ограничения</h3>
+<p>Целевая аудитория игры — пользователи от 13 лет.</p>
+<p>Игра не предназначена специально для детей младше 13 лет.</p>
+<p>Если законодательство страны пользователя предусматривает более высокий минимальный возраст для самостоятельного предоставления согласия на обработку данных, применяются соответствующие требования.</p>
+<p>Обработка данных несовершеннолетних и рекламное согласие регулируются применимым законодательством и правилами рекламных сервисов.</p>
+<p>Если родитель или законный представитель считает, что данные ребёнка были предоставлены неправомерно, он может обратиться к разработчику для рассмотрения вопроса и удаления соответствующих данных.</p>
+<h3>12. Права пользователей</h3>
+<p>В зависимости от применимого законодательства пользователь может иметь право:</p>
+<ul>
+<li>Получать сведения об обработке своих данных.</li>
+<li>Запрашивать доступ к данным.</li>
+<li>Исправлять неточные данные.</li>
+<li>Запрашивать удаление данных.</li>
+<li>Ограничивать обработку данных.</li>
+<li>Возражать против обработки.</li>
+<li>Отзывать ранее предоставленное согласие.</li>
+<li>Обращаться в компетентные органы по защите данных.</li>
+</ul>
+<p>Запросы направляются на vnenormy.games@gmail.com.</p>
+<p>Обращения рассматриваются в сроки, предусмотренные применимым законодательством.</p>
+<h3>13. Политики сторонних сервисов</h3>
+<p>Google:<br><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p>Google AdMob:<br><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></p>
+<p>Google UMP:<br><a href="https://developers.google.com/admob/android/privacy">https://developers.google.com/admob/android/privacy</a></p>
+<p>Supabase:<br><a href="https://supabase.com/privacy">https://supabase.com/privacy</a></p>
+<p>DonationAlerts:<br><a href="https://www.donationalerts.com/legal/privacy-policy">https://www.donationalerts.com/legal/privacy-policy</a></p>
+<p>Telegram:<br><a href="https://telegram.org/privacy">https://telegram.org/privacy</a></p>
+<p>Twitch:<br><a href="https://www.twitch.tv/p/legal/privacy-notice/">https://www.twitch.tv/p/legal/privacy-notice/</a></p>
+<h3>14. Изменения политики</h3>
+<p>Настоящая политика может обновляться при изменении функциональности игры, используемых сервисов или применимых требований законодательства.</p>
+<p>Актуальная версия публикуется на официальном сайте разработчика.</p>
+<h3>15. Контактная информация</h3>
+<p>Разработчик: Кимасов Никита Сергеевич</p>
+<p>Студия: VNENORMY GAMES</p>
+<p>Страна: Республика Казахстан</p>
+<p>Email: vnenormy.games@gmail.com</p>
+<p>Сайт: <a href="https://vnenormy.github.io">https://vnenormy.github.io</a></p>
+<p>Telegram: <a href="https://t.me/vnenormygames">https://t.me/vnenormygames</a></p>
+<hr></article><article id="en" hidden><h1>PRIVACY POLICY</h1>
+<h2>DON'T PRESS! / НЕ НАЖИМАЙ!</h2>
+<p><strong>VNENORMY GAMES</strong></p>
+<p>Version dated December 8, 2026.</p>
+<h3>1. General provisions</h3>
+<p>This Privacy Policy describes how information relating to users of the mobile game DON'T PRESS! is processed and protected.</p>
+<p>Developer and responsible individual: Nikita Sergeevich Kimasov, independent developer operating as VNENORMY GAMES, Republic of Kazakhstan.</p>
+<p>Privacy contact: vnenormy.games@gmail.com</p>
+<p>Official website: <a href="https://vnenormy.github.io">https://vnenormy.github.io</a></p>
+<p>The game is intended for international distribution in countries where it is lawfully available.</p>
+<h3>2. Information processed</h3>
+<p><strong>Local data</strong></p>
+<p>The game may store the following information on the user's device:</p>
+<ul>
+<li>Game progress and settings.</li>
+<li>Selected language.</li>
+<li>Game attempt history.</li>
+<li>Personal records and statistics.</li>
+<li>Achievements.</li>
+<li>Player nickname.</li>
+<li>Rewarded time-restoration state.</li>
+</ul>
+<p>This information is used to operate the game.</p>
+<p><strong>Online profile and global leaderboards</strong></p>
+<p>Anonymous authentication through Supabase is used for online leaderboard functionality.</p>
+<p>Online features may process:</p>
+<ul>
+<li>Internal user identifiers.</li>
+<li>Player nicknames.</li>
+<li>Game results and modes.</li>
+<li>Run identifiers.</li>
+<li>Timestamps.</li>
+<li>Time-restoration information.</li>
+<li>Technical information necessary for security and fraud prevention.</li>
+</ul>
+<p>Player nicknames and results may appear on public leaderboards.</p>
+<p>The game does not require a name, email address, or password for anonymous authentication.</p>
+<p>Server infrastructure may process IP addresses and technical request logs.</p>
+<h3>3. Advertising</h3>
+<p>The game uses Google AdMob to provide voluntary rewarded advertisements.</p>
+<p>Rewarded videos are requested by players to restore game time.</p>
+<p>The game does not use forced interstitial advertisements or banner advertisements.</p>
+<p>Google Mobile Ads SDK may process:</p>
+<ul>
+<li>IP addresses.</li>
+<li>Device or account identifiers.</li>
+<li>App interactions.</li>
+<li>Diagnostic information.</li>
+<li>Other technical information necessary for advertising, analytics, and fraud prevention.</li>
+</ul>
+<p>Google User Messaging Platform (UMP) is used to manage advertising consent.</p>
+<p>The advertising SDK may process technical information after initialization, even if the player has not yet requested a rewarded video.</p>
+<p>Server-side reward verification may involve transmitting an anonymous player identifier and a one-time transaction identifier.</p>
+<p>Declining rewarded advertisements does not restrict access to the core game modes.</p>
+<h3>4. Purposes of processing</h3>
+<p>Information is processed to:</p>
+<ul>
+<li>Operate the game.</li>
+<li>Save progress and settings.</li>
+<li>Calculate statistics and achievements.</li>
+<li>Provide global leaderboards.</li>
+<li>Verify advertising rewards.</li>
+<li>Prevent fraud and abuse.</li>
+<li>Maintain security.</li>
+<li>Respond to user requests.</li>
+</ul>
+<p>Information is processed on applicable lawful grounds, including consent where required, provision of requested functionality, and service security.</p>
+<h3>5. Third-party services</h3>
+<p>The following third-party services are used or accessible through the game:</p>
+<p><strong>Supabase</strong> — anonymous authentication, server-side data storage, global leaderboards, and reward verification.</p>
+<p><strong>Google AdMob</strong> — advertisements and related advertising technologies.</p>
+<p><strong>Google UMP</strong> — advertising consent management.</p>
+<p><strong>DonationAlerts</strong> — voluntary financial support for the developer.</p>
+<p><strong>Telegram</strong> — the official studio channel.</p>
+<p><strong>Twitch</strong> — the game creator's channel.</p>
+<p>When opening external links, users may be redirected to a third-party application or web browser. Processing by those services is governed by their respective privacy policies.</p>
+<p>The game does not require users to subscribe to social media channels.</p>
+<h3>6. Voluntary developer support</h3>
+<p>Users may voluntarily support the developer through DonationAlerts.</p>
+<p>The game does not directly accept payments, request banking details, or process payment information.</p>
+<p>Donations do not provide in-game advantages.</p>
+<p>Payments are processed by the external service.</p>
+<h3>7. Game result cards</h3>
+<p>Users may create, save, and share images containing their game results.</p>
+<p>Result cards are generated directly on the device and may contain:</p>
+<ul>
+<li>Game mode.</li>
+<li>Run duration.</li>
+<li>Personal record.</li>
+<li>Number of attempts and achievements.</li>
+<li>Game website URL.</li>
+</ul>
+<p>Result cards do not contain internal account identifiers, authentication tokens, or email addresses.</p>
+<p>The game does not upload result cards to its own cloud storage or publish them automatically.</p>
+<p>When the Share feature is used, the image is transferred to the application selected by the user through the Android system share sheet.</p>
+<p>Saved images remain on the device until deleted by the user.</p>
+<h3>8. Data retention and deletion</h3>
+<p>Local game data remains on the user’s device until the user deletes progress in the game, clears the app data, or uninstalls the app. Images saved to the gallery must be deleted separately by the user.</p>
+<p>The online profile and related server data can be deleted in the game or on the <a href="https://vnenormy.github.io/account-deletion.html">account deletion page</a> with a one-time code saved in advance. Requests without a code are accepted at <a href="mailto:vnenormy.games@gmail.com">vnenormy.games@gmail.com</a>. Receipt is acknowledged within 3 business days. After sufficient verification of account ownership, the account and related server data are deleted within 30 calendar days. If verification is insufficient, additional information is requested. Do not send a password, token, UUID, nickname, or secret key.</p>
+<p>A successful deletion removes the Supabase Auth account, profile and nickname, ranked runs, related recovery and ad-reward verification records, and account-linked rate-limit data. The deletion code is stored only as a SHA-256 digest and is removed when used, revoked, replaced, or when the account is deleted. A one-way hash of the account identifier is retained for 8 days to block access from an already issued JWT; this covers Supabase’s documented maximum 7-day JWT lifetime plus a margin. After expiry, the row becomes eligible for bounded automatic cleanup on later requests; physical cleanup may occur later. To limit guessing, the server stores an HMAC representation of the network address and an attempt counter. These become eligible for cleanup after 24 hours and are pruned on later requests, so actual deletion may occur later.</p>
+<p>Account deletion does not remove local saves, gallery images, Supabase provider logs, or information already received by Google AdMob. Supabase documentation says API/DB logs on the Free plan are generally available for 1 day; this project’s setting was not separately confirmed. Google controls its advertising-data retention periods. Uninstalling the app alone does not delete the online account.</p>
+<h3>9. International data processing</h3>
+<p>The game is intended for international distribution.</p>
+<p>The Supabase server infrastructure is hosted in the Sydney region, Australia.</p>
+<p>Third-party service providers may process information in other countries in accordance with their respective policies and applicable laws.</p>
+<p>International data transfers are subject to applicable legal requirements and safeguards where required.</p>
+<h3>10. Data security</h3>
+<p>Security measures include server authentication, database access controls, request limits, one-time transaction identifiers, and cryptographic verification of advertising reward signatures.</p>
+<p>Despite these measures, absolute security of electronic systems cannot be guaranteed.</p>
+<p>Users should not send passwords, payment details, or secret tokens to the developer.</p>
+<h3>11. Age requirements</h3>
+<p>The intended audience is users aged 13 and older.</p>
+<p>The game is not specifically directed at children under 13.</p>
+<p>Where local law establishes a higher minimum age for independently consenting to data processing, the applicable legal requirements apply.</p>
+<p>Processing of minors' information and advertising consent are subject to applicable laws and advertising service requirements.</p>
+<p>Parents or legal guardians who believe that a child's information has been provided unlawfully may contact the developer to request review and deletion of the relevant information.</p>
+<h3>12. User rights</h3>
+<p>Depending on applicable law, users may have the right to:</p>
+<ul>
+<li>Receive information about data processing.</li>
+<li>Request access to their data.</li>
+<li>Correct inaccurate information.</li>
+<li>Request deletion.</li>
+<li>Restrict processing.</li>
+<li>Object to processing.</li>
+<li>Withdraw previously provided consent.</li>
+<li>Contact competent data protection authorities.</li>
+</ul>
+<p>Requests may be submitted to vnenormy.games@gmail.com.</p>
+<p>Requests are handled within the time limits established by applicable law.</p>
+<h3>13. Third-party privacy policies</h3>
+<p>Google:<br><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p>Google AdMob:<br><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></p>
+<p>Google UMP:<br><a href="https://developers.google.com/admob/android/privacy">https://developers.google.com/admob/android/privacy</a></p>
+<p>Supabase:<br><a href="https://supabase.com/privacy">https://supabase.com/privacy</a></p>
+<p>DonationAlerts:<br><a href="https://www.donationalerts.com/legal/privacy-policy">https://www.donationalerts.com/legal/privacy-policy</a></p>
+<p>Telegram:<br><a href="https://telegram.org/privacy">https://telegram.org/privacy</a></p>
+<p>Twitch:<br><a href="https://www.twitch.tv/p/legal/privacy-notice/">https://www.twitch.tv/p/legal/privacy-notice/</a></p>
+<h3>14. Changes to this policy</h3>
+<p>This Privacy Policy may be updated to reflect changes in game functionality, service providers, or applicable legal requirements.</p>
+<p>The current version is published on the developer's official website.</p>
+<h3>15. Contact information</h3>
+<p>Developer: Nikita Sergeevich Kimasov</p>
+<p>Studio: VNENORMY GAMES</p>
+<p>Country: Republic of Kazakhstan</p>
+<p>Email: vnenormy.games@gmail.com</p>
+<p>Website: <a href="https://vnenormy.github.io">https://vnenormy.github.io</a></p>
+<p>Telegram: <a href="https://t.me/vnenormygames">https://t.me/vnenormygames</a></p></article><footer><a href="account-deletion.html">Страница удаления аккаунта / Account deletion page</a><p>VNENORMY GAMES · <a href="mailto:vnenormy.games@gmail.com">vnenormy.games@gmail.com</a></p></footer></main><script>function setPrivacyLanguage(l){l=l==='en'?'en':'ru';document.documentElement.lang=l;document.title=l==='en'?"Privacy policy — DON'T PRESS!":'Политика конфиденциальности — НЕ НАЖИМАЙ!';document.getElementById('ru').hidden=l!=='ru';document.getElementById('en').hidden=l!=='en';document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b.textContent.trim().toLowerCase()===l)));try{localStorage.setItem('vn-language',l)}catch{}}let language;try{language=localStorage.getItem('vn-language')}catch{}setPrivacyLanguage(language==='en'||language==='ru'?language:(navigator.language||'ru').startsWith('ru')?'ru':'en')</script></body></html>
